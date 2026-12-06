@@ -1,24 +1,22 @@
-# Python Data Analysis Portfolio
+# Python Data Analysis
 
-Welcome to my Python Data Analysis Portfolio.
+This repository is where I work on Python and data analysis projects.
 
-This repository contains practical projects demonstrating my skills in Python, data analysis, data cleaning, and data visualization.
+I am using it to practise working with datasets, writing Python code, finding patterns in data, and creating visualizations.
 
-## Skills
+## Tools I Use
+
 - Python
-- NumPy
 - Pandas
+- NumPy
 - Matplotlib
-- Data Cleaning
-- Exploratory Data Analysis (EDA)
 - SQL
+- Power BI
 
 ## Projects
 
-Projects will be added here as I complete them.
+I will add my completed projects here, along with the code, datasets, and explanations of my work.
 
-## About Me
+## About
 
-I am a Computer Applications graduate interested in Data Science, Data Analytics, and Artificial Intelligence.
-
-I am continuously developing my programming and analytical skills through practical projects.
+I completed my Bachelor's degree in Computer Applications. I am currently improving my programming and data analysis skills through regular practice and projects.
